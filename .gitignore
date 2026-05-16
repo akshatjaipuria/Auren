@@ -5,16 +5,16 @@ Thumbs.db
 .idea/
 
 # --- Backend (Python) ---
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
 backend/logs/
 backend/*.db
 backend/*.db-journal
 backend/*.log
-backend/__pycache__/
 backend/.venv/
 backend/env/
 backend/venv/
-backend/*.py[cod]
-backend/*$py.class
 
 # --- Frontend (Next.js / Node) ---
 frontend/node_modules/
