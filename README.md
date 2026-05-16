@@ -1,52 +1,66 @@
-# Auren: Adaptive Cognitive Companion
+# 🌌 Auren: The Adaptive Cognitive Companion
+> *Transforming behavioral noise into structured cognitive intelligence.*
 
-A high-fidelity behavioral intelligence system designed to track, analyze, and evolve cognitive states through agentic loops. Auren combines a **Radiant Light** aesthetic with a sophisticated **Python/FastAPI** backend and a **Next.js** neural dashboard.
+Auren is not just a dashboard; it is a **high-fidelity cognitive mirror**. By merging sophisticated agentic loops with a radiant, glassmorphic interface, Auren provides a state-of-the-art workspace for behavioral evolution.
 
-## 🌌 Core Architecture
+---
 
-### 🧠 The Brain (Backend)
-- **FastAPI Gateway**: High-performance REST API for cognitive data ingestion.
-- **Agentic Loop**: 
-  - **AnalysisAgent**: Extracts behavioral signals using Gemini V2.
-  - **AuditAgent**: Synthesizes binary cognitive vectors into human-readable narratives.
-  - **RecommendationAgent**: Matches environmental context with current state for optimal interventions.
-- **State Evolution**: A token-optimized binary intelligence system (SQLite/SQLAlchemy).
-- **Single-Pass Synthesis**: Integrated caching for zero-latency dashboard refreshes.
+## ✨ Premium Features
 
-### 🎨 The Dashboard (Frontend)
-- **Radiant Light Theme**: Pastel glassmorphism with high-shadow elevation.
-- **Neural Burst VFX**: Starry celebration effects on journal submission (Framer Motion).
-- **Responsive Metrics**: Real-time SVG sparklines and grounded cognitive flow bars.
+### 🧠 1. The Neural Core (Agentic Loop)
+- **High-Impact Behavioral Extraction**: Real-time analysis of sentiment, topics, and subtle cognitive signals with **70% reactivity**.
+- **Binary Intelligence Evolution**: A token-optimized state engine that translates emotions into a persistent three-dimensional vector: `[Stability, Focus, Stress]`.
+- **Single-Pass Synthesis**: Zero-latency dashboard refreshes powered by a predictive caching architecture.
 
-## 🚀 Getting Started
+### 🎨 2. Radiant Light Workspace
+- **Celestial Glassmorphism**: A stunning, airy interface using high-shadow elevation and pastel gradients for maximum clarity.
+- **Neural Burst VFX**: Golden "Celestial Sparkles" triggered by your reflections to celebrate cognitive milestones.
+- **Sparkline Intelligence**: Live SVG trend lines providing immediate visual feedback on your behavioral trajectory.
 
-### Prerequisites
-- Python 3.10+
-- Node.js 18+
-- Gemini API Key
+### 📂 3. Temporal Archival Management
+- **Intelligent Insight Stamping**: Every historical entry is automatically enriched with mood scores and pattern tags.
+- **Sovereign CRUD**: Full archival control with persistent deletion tools that trigger immediate brain re-syncs.
 
-### Installation
+---
 
-1. **Backend Setup**
-   ```bash
-   cd backend
-   uv venv
-   uv sync
-   uv run uvicorn main:app --reload
-   ```
+## 🛠️ Technology Stack
 
-2. **Frontend Setup**
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   ```
+| Component | Technology | Role |
+| :--- | :--- | :--- |
+| **Brain** | Python 3.10+ / FastAPI | Core Neural Gateway |
+| **Intelligence** | Gemini V2 (Google GenAI) | Agentic Loop Engine |
+| **Persistence** | SQLAlchemy / SQLite | Persistent Binary State |
+| **Dashboard** | Next.js 14 / Framer Motion | Radiant UI Layer |
+| **Styles** | Vanilla CSS / Tailwind | Glassmorphic Design System |
 
-## 🛠️ Operational Audit
-Behavioral logs are stored locally in `backend/logs/auren.log`. These logs provide a structured, tagged audit trail of the agentic loops, including:
-- `[TOOL_INVOCATION]`: Real-time tracking of database tools.
-- `[LLM_QUERY]`: Deep traces of cognitive synthesis.
-- `[TXN-ID]`: Unique transaction IDs for tracing every thought process.
+---
 
-## 🛡️ License
-Private / Proprietary - Auren Behavioral Intelligence Labs.
+## 🛡️ Operational Audit (The Glass Box)
+Auren prioritizes transparency. Every cognitive decision is recorded in the **Audit Trail**:
+
+📁 **`backend/logs/auren.log`**
+- **`[LLM_QUERY]`**: Complete transparency into the Brain's reasoning.
+- **`[TOOL_INVOCATION]`**: Real-time visibility into database and memory tool-use.
+- **`[TXN-ID]`**: Unique transaction IDs for tracing every agentic thread.
+
+---
+
+## 🚀 Deployment Guide
+
+### 1. Initialize the Neural Core
+```bash
+cd backend
+uv sync
+uv run uvicorn main:app --reload --port 8000
+```
+
+### 2. Ignite the Radiant Dashboard
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+*Designed by Antigravity for Auren Behavioral Intelligence Labs.*
